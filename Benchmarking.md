@@ -1,11 +1,11 @@
 Table of contents
 =================
   * [Table of contents](#table-of-contents)
-  * [Benchmark: Dispatcher Pattern](#Benchmark:-Dispatcher-Pattern)
-    * [Burst Test](#Burst-Test)
-    * [Sequential test](#Sequential-test)
-    * [Conclusion](#Conclusion)
-    * [Test Context](#Test-Context)
+  * [Benchmark: Dispatcher Pattern](#benchmark:-dispatcher-pattern)
+    * [Burst Test](#burst-test)
+    * [Sequential test](#sequential-test)
+    * [Conclusion](#conclusion)
+    * [Test Context](#test-context)
 
 #Benchmark: Dispatcher Pattern
 
