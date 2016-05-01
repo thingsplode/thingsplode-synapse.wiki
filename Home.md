@@ -4,4 +4,4 @@ Table of contents
 =================
 
   * [Table of contents](#table-of-contents)
-  * [Benchamrking](#installation)
+  * [Benchamrking](#https://github.com/thingsplode/thingsplode-synapse/wiki/Benchmarking)
