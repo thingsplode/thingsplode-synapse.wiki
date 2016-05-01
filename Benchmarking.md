@@ -1,4 +1,13 @@
-#DispatchedFutureHandler Test
+Table of contents
+=================
+  * [Table of contents](#table-of-contents)
+  * [Benchmark: Dispatcher Pattern](#Benchmark:-Dispatcher-Pattern)
+    * [Burst Test](#Burst-Test)
+    * [Sequential test](#Sequential-test)
+    * [Conclusion](#Conclusion)
+    * [Test Context](#Test-Context)
+
+#Benchmark: Dispatcher Pattern
 
 The scope of this test is to find out the efficiency of the two main *Dispatcher Pattern* strategies:
 * DispatcherPattern.BLOCKING_REQUEST - waits for the response of the first request before dispatching the second request;
