@@ -1,7 +1,7 @@
 Table of contents
 =================
   * [Table of contents](#table-of-contents)
-  * [Benchmark: Dispatcher Pattern](#benchmark:-dispatcher-pattern)
+  * [Benchmark: Dispatcher Pattern](#benchmark-dispatcher-pattern)
     * [Burst Test](#burst-test)
     * [Sequential test](#sequential-test)
     * [Conclusion](#conclusion)
