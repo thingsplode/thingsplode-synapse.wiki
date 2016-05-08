@@ -2,7 +2,9 @@
 ```
 @JsonDeserialize(using = MediaTypeDeserializer.class)
 @JsonSerialize(using = MediaTypeSerializer.class)
-public class MediaType {}
+public class MediaType {
+...
+}
 ```
 ###Serializer:
 ```
