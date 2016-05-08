@@ -16,7 +16,7 @@ public class MediaTypeSerializer extends StdSerializer<MediaType> {
 
     @Override
     public void serialize(MediaType value, JsonGenerator gen, SerializerProvider provider) throws IOException {
-        gen.writeStringField("media_type", value.getName());
+        gen.writeString(value.getName());
     }
     
 }
