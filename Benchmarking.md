@@ -25,7 +25,7 @@ for (1:100)
 	responseFuture = dispatch(request)
 	dispatchedRequestList.add(responseFuture)
 
-wait until dispatchedRequestList.size = 0
+block until dispatchedRequestList.size == 0
 ...
 responseFuture.responseReceived(dispatchedRequestList.remove(this))
 
